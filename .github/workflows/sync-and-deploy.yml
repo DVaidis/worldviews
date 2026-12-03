@@ -1,0 +1,97 @@
+name: Sync Google Doc and deploy site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * *"   # every day at 05:17 UTC
+  workflow_dispatch:        # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  sync-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the Google Doc and remove personal data
+        env:
+          HUB_DOC_ID: ${{ secrets.HUB_DOC_ID }}
+        run: |
+          DOC_ID="${HUB_DOC_ID:-$(jq -r '.googleDocId // ""' site.config.json)}"
+          if [ -z "$DOC_ID" ]; then
+            echo "::warning::Secret HUB_DOC_ID is not set. Keeping the previous content."
+          elif curl -fsSL "https://docs.google.com/document/d/${DOC_ID}/export?format=md" -o /tmp/raw.md \
+             && grep -q '^# ' /tmp/raw.md; then
+            python3 scripts/sanitize.py /tmp/raw.md /tmp/hub.md /tmp/stats.json site.config.json
+            if ! cmp -s /tmp/hub.md content/hub.md || ! cmp -s /tmp/stats.json content/stats.json; then
+              mv /tmp/hub.md content/hub.md
+              mv /tmp/stats.json content/stats.json
+              date -u '+%Y-%m-%d %H:%M UTC' > content/last-sync.txt
+              echo "Content updated."
+            else
+              echo "No change in the Google Doc."
+            fi
+          else
+            echo "::warning::Google Doc not reachable or not public (Share > Anyone with the link > Viewer). Keeping the previous content."
+          fi
+
+      - name: Download the public members sheet (names + ORCID, consented rows only)
+        env:
+          MEMBERS_SHEET_URL: ${{ secrets.MEMBERS_SHEET_URL }}
+        run: |
+          URL="${MEMBERS_SHEET_URL:-$(jq -r '.membersSheetUrl // ""' site.config.json)}"
+          if [ -n "$URL" ]; then
+            ID=$(echo "$URL" | sed -E 's#.*/d/([^/]+).*#\1#')
+            GID=$(echo "$URL" | grep -oE 'gid=[0-9]+' | head -1 | cut -d= -f2)
+            if curl -fsSL "https://docs.google.com/spreadsheets/d/${ID}/export?format=csv&gid=${GID:-0}" -o /tmp/members.csv \
+               && ! head -c 200 /tmp/members.csv | grep -qi '<html'; then
+              python3 scripts/members.py /tmp/members.csv content/members.json
+            else
+              echo "::warning::Members sheet not reachable (Share > Anyone with the link > Viewer). Keeping the previous list."
+            fi
+          fi
+
+      - name: Download the official ORCID iD icon (once)
+        run: |
+          if [ ! -s assets/orcid.svg ]; then
+            for u in https://upload.wikimedia.org/wikipedia/commons/0/06/ORCID_iD.svg https://ndownloader.figshare.com/files/8439047; do
+              curl -fsSL "$u" -o assets/orcid.svg && grep -q '<svg' assets/orcid.svg && break
+              rm -f assets/orcid.svg
+            done
+            [ -s assets/orcid.svg ] || echo "::warning::ORCID icon not downloaded; ORCID iDs are shown without the icon."
+          fi
+
+      - name: Download world map (country shapes, once)
+        run: |
+          if [ ! -s assets/countries-110m.json ]; then
+            curl -fsSL https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json -o assets/countries-110m.json \
+              && grep -q '"Topology"' assets/countries-110m.json \
+              || { rm -f assets/countries-110m.json; echo "::warning::World map download failed; the site will load it from the CDN."; }
+          fi
+          rm -f assets/land-110m.json
+
+      - name: Commit synced content
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A content assets
+          git diff --cached --quiet || (git commit -m "Sync content from Google Doc" && git push)
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4
