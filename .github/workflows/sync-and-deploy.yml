@@ -87,8 +87,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A content assets
-          git diff --cached --quiet || (git commit -m "Sync content from Google Doc" && git push)
-
+          git diff --cached --quiet || (git commit -m "Sync content from Google Doc" && git pull --rebase origin main && git push origin HEAD:main)
+          
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
