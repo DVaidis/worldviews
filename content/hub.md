@@ -83,11 +83,25 @@ As of March 2026, we are assessing the feasibility of the project and **gauging 
 
 The next step will be to secure funding for project coordination and administration. Subsequent phases will include methodological task force for the network approach, the validation of materials and procedures, translations, estimation of Registered Report feasibility, and data collection. We aim to complete and publish the project by 2029\.
 
-# **INFORMATION LOG** {#information-log}
+List
+
+D. Vaidis	role		ORCID		
+
+[**Workflow and Tasks	1**](#workflow-and-tasks)
+
+[**Theorization Taskforce	2**](#theorization-taskforce)
+
+[**Methodological Taskforce	2**](#methodological-taskforce)
+
+[**Task Forces Members TASKFORCES	4**](#task-forces-members-taskforces)
+
+[**Additional Resources	7**](#additional-resources)
+
+# 
 
 # **Workflow and Tasks** {#workflow-and-tasks}
 
-| ![Aucun type][image3] Description | State | Who | Deadline/Done | ![Fichiers][image4] File location |
+| ![Aucun type][image1] Description | State | Who | Deadline/Done | ![Fichiers][image2] File location |
 | :---- | :---: | :---: | :---: | :---: |
 | General Framework of Data | Done | Lead Team | 2026.10.20 | [WorldView Project](https://drive.google.com/drive/folders/13ZN3s7yuPLQJIX1dJPRDlKEQl_926njg?usp=sharing) |
 | Newsletter 1 | Done | Lead team | Now | [Worldview project communication](https://docs.google.com/document/u/0/d/1vZZOJ2aNBoQuUvlVi67bTufx0E_rHuKHBcJ_GqwPSE4/edit) |
@@ -146,19 +160,23 @@ Current envisioned members of the task forces
 
 # 
 
+# **INFORMATION LOG** {#information-log}
+
 # **WorldViews Assessment Project \- Agreement Between Collaborators**
 
-version 01.90b — 22 Oct. 2026  
-version 01.91b — 06 Nov. 2026 \- minor amendment  
-Version 0.95b — 18 Nov. 2026 \- follow-up paper precision
+Version 1.0 — 02 Dec. 2026
 
-*Working draft for review by the full team* *— not yet open for signature. At this stage, all comments and suggestions are welcome.*
+Versioning:  
+Version 0.4 — 25 Nov. 2026 \- participants and collaborators  
+version 0.3 — 18 Nov. 2026 \- follow-up paper precision  
+version 0.2 — 06 Nov. 2026 \- minor amendment  
+version 0.1 — 22 Oct. 2026 \- initial draft
 
 This Agreement Between Collaborators (ABC) follows the consideration list of Vaidis et al. ([2026](https://osf.io/preprints/osf/yvm5h_v3)) as well as suggestions from the Planning and Agreement for Collaborative Teams checklist (PACT v0.27; Sætrevik et al., [2026](https://doi.org/10.17605/OSF.IO/MAK4Q)). It is not a legal contract per se but serves as a clear framework for the collaboration, as a guide for clarifying agreements and resolving disagreements. Any change is issued as a new version that collaborators approve again (see Section 14).
 
 ## **At a glance — 7 key points**
 
-* # **Organisation**. Co-led by Anaelle LARA (PhD candidate, main contact) and David C. VAIDIS, Université de Toulouse. Taskforces (theory, methods and statistics, ethics, translation), each with a coordinator and a co-lead as link; a project manager is welcome.
+* # **Organisation**. Co-led by Anaelle LARA (PhD candidate, main contact) and David C. VAIDIS, Université de Toulouse. Taskforces (theory, methods and statistics, ethics, translation), each with a coordinator and a co-lead as link.
 
 * # **Sites**. Data collection site use a local sample (students and general population), with a target agreed with the lead team. No central budget: sites cover their own costs.
 
@@ -237,11 +255,11 @@ Data collection teams are expected to respond to project correspondence and meet
 
 ## **7\. Resource contribution**
 
-Each participating site is expected to collect data from a local population described in advance (including both students and general population). There is no fixed minimum sample size: each site will agree on a target with the lead team according to its own capacity. At this stage, the project has no dedicated budget, so recruitment costs are covered by each site. Sites with more resources may, however, offer to share them with sites that have fewer (see below).
+Each participating site is expected to collect data from a local population described in advance (including both students and general population). There is no fixed minimum sample size: each site will agree on a target with the lead team according to its own capacity and the number of site collaborators. At this stage, the project has no dedicated budget, so recruitment costs are covered by each site. Sites with more resources may, however, offer to share them with sites that have fewer (see below; acknowledgement of funding contribution).
 
 Contributions go well beyond funding and data collection. Statistical, programming or theoretical expertise, infrastructure (servers, software), administrative support (ethics, grants, logistics), and translation and cultural adaptation are all valued, and they are credited through CRediT (Section 8).
 
-To limit the overreliance on WEIRD (Henrich et al., [2010](https://doi.org/10.1017/S0140525X0999152X)) samples, we aim to include sites from under-represented regions. Teams with limited resources are invited to describe their needs (translation, adaptation, participant compensation) in the collaborator survey. One team could be dedicated to seeking grants or sponsorship from better-funded sites, although no support can be guaranteed at this stage.
+To limit the overreliance on WEIRD (Henrich et al., [2010](https://doi.org/10.1017/S0140525X0999152X)) samples, we aim to include sites from under-represented regions. Teams with limited resources are invited to describe their needs (translation, adaptation, participant compensation) to the lead team. One team could be dedicated to seeking grants or sponsorship from better-funded sites, although no support can be guaranteed at this stage.
 
 ## **8\. Authorship and Credit**
 
@@ -273,19 +291,19 @@ Results will be reported accurately and transparently, whether or not they suppo
 
 Disagreements are inevitable in large collaborations. The lead team will carefully consider dissenting opinions and discuss them with the collaborators concerned. When a disagreement concerns the interpretation of the data, we will make every effort to report it in the discussion section, within the limits set by reviewers, editors and length constraints.
 
-## **11\. Timeline and milestones (as of October 2026\)**
+## **11\. Timeline and milestones (as of December 2026\)**
 
 | Period | Milestone |
 | ----: | :---- |
 | Oct 2026 | Review of the collaborator agreement |
-| Oct 2026 – Jan 2027 | Theorization taskforce (theoretical refinement, measures) |
-| Nov – Dec 2026 | Assessment of the RR option — **decision** |
-| Dec 2026 – Feb 2027 | Methodology (network approach, analysis plan) |
-| Dec 2026 – Mar 2027 | Writing taskforce (partial overlap with other taskforces) |
-| Jan 2027 | Ethics package (ERB/IRB) — coordinator required |
+| Nov 2026 – Fev 2027 | Theorization taskforce (theoretical refinement, measures) |
+| Dec 2026 – Feb 2027  | Assessment of the RR option — **decision** |
+| Dec 2026 – Mar 2027 | Methodology (network approach, analysis plan) |
+| Jan – Apr 2027 | Writing taskforce (partial overlap with other taskforces) |
+| Jan – Feb 2027 | Ethics package (ERB/IRB) — coordinator required |
 | Feb – Mar 2027 | Translations — coordinator required |
 | Mar – Apr 2027 | Pre-test |
-| From May–Jun 2027 (TBC) | Data collection, up to 12 months depending on the RR scenario |
+| From May–Jun 2027 (TBC) | Data collection start, up to 18 months depending on the RR scenario |
 | Mid-2028 – 2029 | Data analysis, Stage 2 RR or final manuscript, peer review and publication |
 | 2029 | Expected end of the collaboration with the publication |
 
@@ -303,7 +321,7 @@ Press releases will be coordinated by the lead team and will highlight the colla
 
 The Stage 1 RR or preregistration and the final manuscript will be posted as preprints (e.g., PsyArXiv). We aim to publish in an international peer-reviewed journal with a broad readership that supports open science practices (e.g., Registered Reports, open data); the outlet will be decided at a later stage, based on suggestions from the full team. The open access route (green, gold or diamond) and the funding of possible APCs also remain to be decided. Collaborators whose institutions have publishing agreements (e.g., read-and-publish deals) or funds that could cover APCs are invited to contact the lead team.
 
-Collaborators may propose secondary analyses or add-on projects to the lead team, who will check overlap with the main paper(s). Before the public release of the data, such projects may only start with the lead team's agreement; projects with a mainly educational purpose (e.g., Master's theses) are an exception, provided their reports are not made public before the release of the main project. All collaborators who contributed to the project (data collection, methods or else) will have the opportunity to will be co-authors on follow-up any papers when this is relevant with the project and their contribution preceding the public release of the data. After the public release, secondary projects can be initiated freely; they are governed by their own collaboration agreement, authorship on the main paper does not automatically carry over, and they should cite the main publication. All collaborators may also be invited to contribute to a data paper describing the dataset (e.g., in *Scientific Data*), for which reading and approving the manuscript is the minimal requirement for authorship.
+Collaborators may propose secondary analyses or add-on projects to the lead team, who will check overlap with the main paper(s). Before the public release of the data, such projects may only start with the lead team's agreement; projects with a mainly educational purpose (e.g., Master's theses) are an exception, provided their reports are not made public before the release of the main project. All collaborators who contributed to the project (data collection, methods or else) will have the opportunity to be co-authors on follow-up papers when this is relevant with the project and their contribution. After the public release, secondary projects can be initiated freely; they are governed by their own collaboration agreement, authorship on the main paper does not automatically carry over, and they should cite the main publication. All collaborators may also be invited to contribute to a data paper describing the dataset (e.g., in *Scientific Data*), for which reading and approving the manuscript is the minimal requirement for authorship.
 
 We will also set the rules for writing the shared manuscript (suggestion mode, comment deadlines, reference manager) and for approval before submission (e.g., email approval from all authors within 2 weeks).
 
@@ -335,10 +353,10 @@ This agreement may change during the project. Changes are kept to a minimum. Min
 * Vaidis, D., Miranda, J. F., Buchanan, E. M., et al. (2026). The advantage of big team science: Lessons learned from cognitive science. *PsyArXiv*. [https\://osf.io/preprints/osf/yvm5h\_v3](https://osf.io/preprints/osf/yvm5h_v3)  
 * World Values Survey Association. World Values Survey. [https\://www\.worldvaluessurvey.org](https://www.worldvaluessurvey.org)
 
-[image1]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAARCAYAAAA7bUf6AAADd0lEQVR4XmWSbWhbVRjHj+mHQRj2m99UynBN0cUFvU1Iu3Zb47CbIkEmtnSCRCWyymYpRKQfLCiKzI9WJn1J0qRtmNP0Lc1L35vYD4aSDteCX9Si0Cu2CTY3ue9/n3tLKsMDf87znPs8v/M/51xWutbOSq9eOo3HGYfnn+KKV9xcufMCV/Y4uaPLnKlaXCbhydMcnrBwwuUXm19j7LGFp88wJjptTGh3jG1//qn2R5cXUtt5HLXaQU2gZpLrJD56yYXfb/nx4OMAqh0cso22e8tnzjKGU4zJrqb0l4Vflb6xKb1wpUWX0gm9OviRLtzw6sI7Xbr4xSd6+XqnXu19W499n9ADm7v61zff13JNTftLzzRameBxsqOO5sxP3k41d/UiKrSjFB2DsrEC8avPIP8Qgxy/B7WQhzjyDfiXLyD5+iv4s8Op5Ww2PnuWIGSV0VkzyqUXVMX9LAT/W5CTc5AiI1A2N8y48oEP2t9/oeJ7E5WOZmjtDkieZu1HW+MxpOw+xyqt9ozQYldJEFrOQeAaIbifg3C+wYyrb1xF9XonhGYbajXVVru22dDAb9iarOy3+HesMHI3sxsNqSTsRsP4eTxIGsPuVAQ7E5SP3iV9i4eRII5rQvhlKqKlvF7+IWNWBoDld3YyRUlWSTgUJei0qJGKkoQyJUZuSCGVZMWsoXUtODHBR+7cOYY8KBQyqiyrsijCGPH793HT74cqS1hMpeB2ueCkX+RiWxv+KRWhKYRTVS0cCvHD4fAxZHt7OyOKomoAcrkcfD4frFYrDg4OTKgx9vf3wZhRDgiCAI1GOBzmR0dH/4PI5IRAtIGKQCAAi8WCUqlk5sbo7u5GfX09FHJh1BmQEDn5H4Rk7tLX14e6ujoUi0WzaW9vz3QxODiISqUCie6q5mR4ePhRiPHRKOrt7TWbascx4p6eHjPO5/PIZrPY2trSgsEgv7q6egJJEcCA6AZkaGgIHo8Hh4eHZqPD4UChUDBjasLy8jJmZ2e1WCzGJ5PJE8iarusKOQTNtRc1Qp3WTnJD6XRan5mZ0QcGBjSa+enpaSuLRCKsv7/fkqKnJCri8TgmJycxPj4OurhHZKwZ343a9fV1LC0tFUmnGNFYNBpla2tr9pWVlRukroWFBd/8/Px7ZPndmubm5vyJROJDcnJ7cXHxNs23aL5GEPYvs/0nL4RYLXsAAAAASUVORK5CYII=>
+[image1]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAQAQMAAAAs1s1YAAAABlBMVEUAAABER0byc6G0AAAAAXRSTlMAQObYZgAAAB9JREFUeF5jYEAD9h8YmEA0MwOYZmSWWQjhs4H56BgAT4ECDeGaeV4AAAAASUVORK5CYII=>
 
-[image2]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAARCAYAAAA7bUf6AAADPElEQVR4XlWUaUhUURTHn0sbQRCZjo4445jOm61XOraR4VTkhzCKSiyizQ9lNUkKGUVoJRQlKaZlRYsgtliZWn2oD0EF0ThCoxTlmFCklUaUQtudd/7duW9myMM73Lfc87v/c+65T5JCBmta2KNh4WPQ+TNZTaEx8i4KFv6O+zj7DxBD/CMPkOHIKKXZ5mYocif3GiiWQnJkzBQAPg8huLBgkLYyH+XUfNjTf8KQAMpzMRwqZ7h4nlHVEUZrVzFKSwbsGcO/bPLSC4V1UkLFR0kqvhodUcABKzkAMCYCnR0EbiSuiIOePVVVgw4w6wONGxp2Giq/bI5y3xKpaDna038IAF9RBPX4CCeqgB1FoIY60MA7DbZpTeBh7jbE7X+B2L0dAxyyLFw0HVISgLbbYiJNnwJk2kA11UB3lwbJVoBpE3DlFSi2fAimY18p1n0H0u5rrVrVHeYCyl3I+DqE3h6C0wHq8QUz4ESRCTDQD//yPFhqPyDpsB/SnjaS3K2I3n39oFYTRa6iPTuZqEFVJehcvYhTb14Dm6/gV2M92j0+TDzQjv768+j/rdKZ4gpWvtp9qXH5Bm17SZHP4eRxrRZbNoKrAbG/YE4b/szS41FtDe52PED7vcdA8XYhEKW7GGR9NWSDpG2tYjlEpXs1yLEKUNNloSRwltfCYcLzrfvgGxrEl+YWoFGoJCpYwzDbfDDYL+F08rAsJyDS6fIQLVkAGhwUIBodhX9sFE867uOF7MJwTy+pn4YIc8wBsqfnE+8xoYRs6VNDu6MKNdMmgnLmg5qbQP4+sBsteGlzwRs7C8/e+clXtE8d0RkBa+oM2Izj+uQtTEnACtcfIbfvLYmtLSsBnT4F+PuIKyKvYdFfb3wmvEnZ3zy6bMmb6IwK90k0zEYbB43BpAca6lR8/x7pWnEzMkLsaKXqic/igHnw6pyu7kRnTK8+M1RYcUJ5WrLRykFvkBwXbLYANq5nKCthWMfPjT1DRUocPInzPnh1WYs8CUEVmo87xUJREGYxTeanOJcX3C16SJGLOXyxKqdNem90SHz1mP4UReoKA8IWBgVrJLr4fxf/EZOk8vF18tyozyarNJxmjcT+A2Xvfumslyg8AAAAAElFTkSuQmCC>
+[image2]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAQCAYAAAAWGF8bAAAAVElEQVR4XmNgGJLAxd3tPy7s6u46H109QQDSiC4GAmQbSshAkg0lxkAw9nBxQFeDFeAyEBmMGogfjBqIFZBsoLO763x8mCQDgRomgDXgx+fR9YEAABbAbvDAaxmAAAAAAElFTkSuQmCC>
 
-[image3]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAQAQMAAAAs1s1YAAAABlBMVEUAAABER0byc6G0AAAAAXRSTlMAQObYZgAAAB9JREFUeF5jYEAD9h8YmEA0MwOYZmSWWQjhs4H56BgAT4ECDeGaeV4AAAAASUVORK5CYII=>
+[image3]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAARCAYAAAA7bUf6AAADd0lEQVR4XmWSbWhbVRjHj+mHQRj2m99UynBN0cUFvU1Iu3Zb47CbIkEmtnSCRCWyymYpRKQfLCiKzI9WJn1J0qRtmNP0Lc1L35vYD4aSDteCX9Si0Cu2CTY3ue9/n3tLKsMDf87znPs8v/M/51xWutbOSq9eOo3HGYfnn+KKV9xcufMCV/Y4uaPLnKlaXCbhydMcnrBwwuUXm19j7LGFp88wJjptTGh3jG1//qn2R5cXUtt5HLXaQU2gZpLrJD56yYXfb/nx4OMAqh0cso22e8tnzjKGU4zJrqb0l4Vflb6xKb1wpUWX0gm9OviRLtzw6sI7Xbr4xSd6+XqnXu19W499n9ADm7v61zff13JNTftLzzRameBxsqOO5sxP3k41d/UiKrSjFB2DsrEC8avPIP8Qgxy/B7WQhzjyDfiXLyD5+iv4s8Op5Ww2PnuWIGSV0VkzyqUXVMX9LAT/W5CTc5AiI1A2N8y48oEP2t9/oeJ7E5WOZmjtDkieZu1HW+MxpOw+xyqt9ozQYldJEFrOQeAaIbifg3C+wYyrb1xF9XonhGYbajXVVru22dDAb9iarOy3+HesMHI3sxsNqSTsRsP4eTxIGsPuVAQ7E5SP3iV9i4eRII5rQvhlKqKlvF7+IWNWBoDld3YyRUlWSTgUJei0qJGKkoQyJUZuSCGVZMWsoXUtODHBR+7cOYY8KBQyqiyrsijCGPH793HT74cqS1hMpeB2ueCkX+RiWxv+KRWhKYRTVS0cCvHD4fAxZHt7OyOKomoAcrkcfD4frFYrDg4OTKgx9vf3wZhRDgiCAI1GOBzmR0dH/4PI5IRAtIGKQCAAi8WCUqlk5sbo7u5GfX09FHJh1BmQEDn5H4Rk7tLX14e6ujoUi0WzaW9vz3QxODiISqUCie6q5mR4ePhRiPHRKOrt7TWbascx4p6eHjPO5/PIZrPY2trSgsEgv7q6egJJEcCA6AZkaGgIHo8Hh4eHZqPD4UChUDBjasLy8jJmZ2e1WCzGJ5PJE8iarusKOQTNtRc1Qp3WTnJD6XRan5mZ0QcGBjSa+enpaSuLRCKsv7/fkqKnJCri8TgmJycxPj4OurhHZKwZ343a9fV1LC0tFUmnGNFYNBpla2tr9pWVlRukroWFBd/8/Px7ZPndmubm5vyJROJDcnJ7cXHxNs23aL5GEPYvs/0nL4RYLXsAAAAASUVORK5CYII=>
 
-[image4]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAQCAYAAAAWGF8bAAAAVElEQVR4XmNgGJLAxd3tPy7s6u46H109QQDSiC4GAmQbSshAkg0lxkAw9nBxQFeDFeAyEBmMGogfjBqIFZBsoLO763x8mCQDgRomgDXgx+fR9YEAABbAbvDAaxmAAAAAAElFTkSuQmCC>
+[image4]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAARCAYAAAA7bUf6AAADPElEQVR4XlWUaUhUURTHn0sbQRCZjo4445jOm61XOraR4VTkhzCKSiyizQ9lNUkKGUVoJRQlKaZlRYsgtliZWn2oD0EF0ThCoxTlmFCklUaUQtudd/7duW9myMM73Lfc87v/c+65T5JCBmta2KNh4WPQ+TNZTaEx8i4KFv6O+zj7DxBD/CMPkOHIKKXZ5mYocif3GiiWQnJkzBQAPg8huLBgkLYyH+XUfNjTf8KQAMpzMRwqZ7h4nlHVEUZrVzFKSwbsGcO/bPLSC4V1UkLFR0kqvhodUcABKzkAMCYCnR0EbiSuiIOePVVVgw4w6wONGxp2Giq/bI5y3xKpaDna038IAF9RBPX4CCeqgB1FoIY60MA7DbZpTeBh7jbE7X+B2L0dAxyyLFw0HVISgLbbYiJNnwJk2kA11UB3lwbJVoBpE3DlFSi2fAimY18p1n0H0u5rrVrVHeYCyl3I+DqE3h6C0wHq8QUz4ESRCTDQD//yPFhqPyDpsB/SnjaS3K2I3n39oFYTRa6iPTuZqEFVJehcvYhTb14Dm6/gV2M92j0+TDzQjv768+j/rdKZ4gpWvtp9qXH5Bm17SZHP4eRxrRZbNoKrAbG/YE4b/szS41FtDe52PED7vcdA8XYhEKW7GGR9NWSDpG2tYjlEpXs1yLEKUNNloSRwltfCYcLzrfvgGxrEl+YWoFGoJCpYwzDbfDDYL+F08rAsJyDS6fIQLVkAGhwUIBodhX9sFE867uOF7MJwTy+pn4YIc8wBsqfnE+8xoYRs6VNDu6MKNdMmgnLmg5qbQP4+sBsteGlzwRs7C8/e+clXtE8d0RkBa+oM2Izj+uQtTEnACtcfIbfvLYmtLSsBnT4F+PuIKyKvYdFfb3wmvEnZ3zy6bMmb6IwK90k0zEYbB43BpAca6lR8/x7pWnEzMkLsaKXqic/igHnw6pyu7kRnTK8+M1RYcUJ5WrLRykFvkBwXbLYANq5nKCthWMfPjT1DRUocPInzPnh1WYs8CUEVmo87xUJREGYxTeanOJcX3C16SJGLOXyxKqdNem90SHz1mP4UReoKA8IWBgVrJLr4fxf/EZOk8vF18tyozyarNJxmjcT+A2Xvfumslyg8AAAAAElFTkSuQmCC>
