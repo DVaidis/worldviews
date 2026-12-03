@@ -1,5 +1,9 @@
 name: Sync Google Doc and deploy site
 
+concurrency:
+  group: sync-content-${{ github.ref }}
+  cancel-in-progress: false
+
 on:
   push:
     branches: [main]
